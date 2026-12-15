@@ -1,0 +1,9 @@
+import{$ as e,F as t,N as n,V as r,_ as i,f as a,g as o,l as s,mt as c,r as l,y as u}from"./De1mT4_O.js";import{t as d}from"#entry";import{t as f}from"./C2Yg1AID.js";import{t as p}from"./DOc6skV4.js";var m={name:`さかもとP`,charge:p(`なばかりプロデューサー兼テイジゴビールタイマー`),profile:p(`ビール大好き！！！！！！`)},h={name:`ビール飲まない社員K`,charge:p(`人の褌や自分の褌で相撲を取ったりする
+<br>
+（主にトラックメーカー）`),profile:p(`ビールじゃなくてハイボールなら飲みます。
+<br>
+定時後ハイボールタイム、よろしこ`)},g={name:`yokizo`,charge:p(`えらそーにする`),profile:p(`リハビリ中で戦力になれないので、えらそーにしてます。`)},_={name:`管理人MAKO`,charge:p(`サイトの管理とお茶汲み`),profile:p(`サイトの管理人です。
+<br>
+音楽作れないのでホムペ担当になりました。
+<br>
+昔懐かしい雰囲気のサイトを作って行きたいと思います！`)},v=[m,h,g,{name:`WestTail`,charge:p(`ProTools見習い`),profile:p(`周囲の素晴らしい才能をリスペクトしつつ頑張りたいと思います`)},{name:`ケロ`,charge:p(`ミュージさん`),profile:p(`ウィットに富んだフレキシブルな音楽でナウなヤングにバカウケ`)},{name:`Gutch`,charge:p(`曲に効果音を突っ込む`),profile:p(`ビール飲めない！！！！！`)},{name:`みーやん`,charge:p(`ハモるの大好きはもりびと`),profile:p(`ボーカルじゃなくてコーラスが得意`)},{name:`台湾豆乳を飲む人`,charge:p(`作業に参加しない係`),profile:p(`ﾆﾎﾝｺﾞワカリマセン`)},{name:`マッキー`,charge:p(`BPM200以上`),profile:p(`お酒大好き！！！！！！`)},{name:`Ag+`,charge:p(`テレアポ`),profile:p(`どこでもアポとります！`)},_],y={class:`member`},b={class:`member-table`},x=[`innerHTML`],S=[`innerHTML`],C=d(u({__name:`member`,setup(u){return(u,d)=>(n(),a(`div`,y,[i(f,null,{default:r(()=>[...d[0]||=[o(`MEMBER`,-1)]]),_:1}),s(`table`,b,[d[1]||=s(`thead`,null,[s(`tr`,null,[s(`th`,{scope:`col`},`名前`),s(`th`,{scope:`col`},`担当`),s(`th`,{scope:`col`},`自己紹介`)])],-1),s(`tbody`,null,[(n(!0),a(l,null,t(e(v),e=>(n(),a(`tr`,{key:e.name},[s(`td`,null,c(e.name),1),s(`td`,{innerHTML:e.charge},null,8,x),s(`td`,{innerHTML:e.profile},null,8,S)]))),128))])])]))}}),[[`__scopeId`,`data-v-d6adae06`]]);export{C as default};
