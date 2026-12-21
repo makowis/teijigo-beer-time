@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{b as e,c as t,d as n,f as r,h as i,m as a,p as o}from"#entry";import{t as s}from"./DK-gqxUW.js";var c=new URL(`nomikai_salaryman.3k9CzwOc.png`,import.meta.url).href,l={class:`not-found`},u=a({__name:`notFound`,setup(a){return(a,u)=>(i(),n(`div`,l,[o(s,null,{default:e(()=>[...u[0]||=[r(`404 NOT FOUND`,-1)]]),_:1}),u[1]||=t(`p`,null,`このページは存在しません。`,-1),u[2]||=t(`img`,{src:c,alt:`飲み会のイラストです。ビール飲みましょう`},null,-1)]))}});export{u as default};

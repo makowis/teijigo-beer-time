@@ -1,1 +1,0 @@
-import{I as e,N as t,f as n}from"./De1mT4_O.js";import{t as r}from"#entry";var i={},a={class:`h1`};function o(r,i){return t(),n(`h1`,a,[e(r.$slots,`default`,{},void 0,!0)])}var s=Object.assign(r(i,[[`render`,o],[`__scopeId`,`data-v-a1fa7766`]]),{__name:`AtomsTbtH1`});export{s as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{_ as e,b as t,c as n,d as r,h as i,m as a,p as o,v as s}from"#entry";import{n as c,r as l,t as u}from"./wX0o-7Lz.js";var d={id:`app`},f=a({__name:`default`,setup(a){return(a,f)=>{let p=s(`VitePwaManifest`);return i(),r(`div`,d,[f[0]||=n(`a`,{href:`#main-container`,class:`skip-link`},`メインコンテンツへスキップ`,-1),o(p),o(l),o(c,null,{default:t(()=>[e(a.$slots,`default`),o(u)]),_:3})])}}});export{f as default};

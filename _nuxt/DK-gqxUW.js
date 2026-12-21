@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{_ as e,d as t,h as n,t as r}from"#entry";var i={},a={class:`h1`},o=Object.assign(r(i,[[`render`,function(r,i){return n(),t(`h1`,a,[e(r.$slots,`default`,{},void 0,!0)])}],[`__scopeId`,`data-v-a1fa7766`]]),{__name:`AtomsTbtH1`});export{o as t};

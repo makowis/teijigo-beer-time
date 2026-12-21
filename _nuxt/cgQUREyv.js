@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=e=>e;export{e as t};
