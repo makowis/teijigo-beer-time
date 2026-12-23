@@ -3076,6 +3076,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@vitejs/plugin-vue@npm:^6.1.2":
+  version: 6.1.2
+  resolution: "@vitejs/plugin-vue@npm:6.1.2"
+  dependencies:
+    "@rolldown/pluginutils": "npm:^1.1.2"
+  peerDependencies:
+    vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
+    vue: ^3.2.25 || ^3.6.0-rc.15
+  checksum: 10c0/3b521b8022f7213552c7a8890904cbad28ff2394172070b6b75027dc79b547fb2f29ca84dcba1fff50555796c80b27b54264dde94c524a70f414ef122d3eb9fd
+  languageName: node
+  linkType: hard
+
 "@vitest/coverage-v8@npm:^5.1.2":
   version: 5.1.2
   resolution: "@vitest/coverage-v8@npm:5.1.2"
@@ -8743,7 +8755,7 @@ __metadata:
     "@nuxt/eslint": "npm:^1.17.0"
     "@types/node": "npm:^26.6.6"
     "@vite-pwa/nuxt": "npm:^2.0.5"
-    "@vitejs/plugin-vue": "npm:^6.0.11"
+    "@vitejs/plugin-vue": "npm:^6.1.2"
     "@vitest/coverage-v8": "npm:^5.1.2"
     "@vue/compiler-dom": "npm:^3.5.43"
     "@vue/compiler-sfc": "npm:^3.5.43"
