@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.17.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@vite-pwa/nuxt": "^2.0.5",
     "@vitejs/plugin-vue": "^6.1.2",
     "@vitest/coverage-v8": "^5.1.2",
