@@ -39,7 +39,7 @@
     "rolldown": "^1.5.1",
     "stylelint": "^18.0.0",
     "stylelint-config-html": "^2.0.0",
-    "stylelint-config-recommended": "^19.0.0",
+    "stylelint-config-recommended": "^19.1.0",
     "stylelint-config-recommended-vue": "^2.0.0",
     "stylelint-config-standard": "^41.0.0",
     "typescript": "^6.0.3",
